@@ -1,0 +1,1 @@
+This is an application written in Java that simulates a library in where you can look up, borrow and return books and other media types available in the library.
