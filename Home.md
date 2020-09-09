@@ -1,3 +1,3 @@
-Welcome to the Mediabiblioteket wiki!
+### Welcome to the Mediabiblioteket wiki 
 
-# This wiki is currently under construction !
+_This wiki is currently under construction_
